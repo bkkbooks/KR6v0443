@@ -1,0 +1,60 @@
+canonical_identifier: bkk:krp/KR6v0443/v1
+canonical_location: https://kanripo.org/bkk/KR6v0443/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+metadata:
+  title: 諸宗教理同異釋
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/B/B32/B32n0181.xml
+    old_id: B32n0181
+  edition:
+    short: bkk
+editions:
+- short: 補編
+  label: 補編
+  source_xml_id: wit.orig
+- short: B
+assets:
+  parts:
+  - {seq: 0, filename: KR6v0443_000.yaml, hash: 'sha256:c4840c33981e11157bee5a7b7dee5b7c50619abd6d596eab991d0f333373f936'}
+  - {seq: 1, filename: KR6v0443_001.yaml, hash: 'sha256:5ec1cabe796dd09798db7868cf0b7b4c5faa85a45716f389d8cf43904067626d'}
+  markers:
+  - {seq: 0, role: markers, filename: assets/KR6v0443_000.markers.yaml, hash: 'sha256:6f7aed5987336b93011786e49a29f104828acc159339890b7b077239a9ada087'}
+  - {seq: 1, role: markers, filename: assets/KR6v0443_001.markers.yaml, hash: 'sha256:0d3acce819f76ebeb681b38d0f1fff6e44b7b05c79b16eb9935f65272ea1d5b4'}
+table_of_contents:
+- ref:
+    seq: 0
+    marker_id: KR6v0443_B_000-mulu-1
+    span:
+    - front
+    - 0
+    - 0
+  label: 序
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0443_B_001-juan-start
+    span:
+    - body
+    - 0
+    - 9024
+  label: 諸宗教理同異釋
+  type: juan
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0443_B_001-mulu-1
+    span:
+    - body
+    - 9
+    - 9
+  label: 本文
+  type: mulu
+  level: 1
+hash: sha256:ce5db5e1740f57042098b507111f8776a27cfe663f2e7d50cb9bf9078667d719
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e
