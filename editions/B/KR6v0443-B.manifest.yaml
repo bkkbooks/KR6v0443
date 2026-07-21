@@ -19,17 +19,17 @@ metadata:
     short: B
 assets:
   parts:
-  - {seq: 0, filename: KR6v0443_000-B.yaml, hash: 'sha256:ea9f31cbd67c81b181aa2728f1e87634d3bd80b0940b9693bf1a4ef720a6cd27'}
+  - {seq: 0, filename: KR6v0443_000-B.yaml, hash: 'sha256:e15820891d5d9577c5fe0775e408c2d50c48f7a4670c06fb96047b2aa57f5168'}
   - {seq: 1, filename: KR6v0443_001-B.yaml, hash: 'sha256:7f9e5007dceb22f937f5729d7ab17f0bf733b6e54be7481696dc5e4cd1cf97e0'}
   markers:
-  - {seq: 0, role: markers, filename: assets/KR6v0443_000-B.markers.yaml, hash: 'sha256:cd7582d61ab40e5dbc0a236162b7dc1511f6b0413a6b5e603abe6b3722b024a0'}
+  - {seq: 0, role: markers, filename: assets/KR6v0443_000-B.markers.yaml, hash: 'sha256:763c2128957b88d5641a327745670ddd3071ec314b80b2476e4796b9ede8cb20'}
   - {seq: 1, role: markers, filename: assets/KR6v0443_001-B.markers.yaml, hash: 'sha256:e06411d4b8bb7f814bac92df69ea21df900e5c56fd98bc3f0a83fe3000864c3e'}
 table_of_contents:
 - ref:
     seq: 0
     marker_id: KR6v0443_B_000-mulu-1
     span:
-    - front
+    - body
     - 0
     - 0
   label: 序
@@ -55,4 +55,4 @@ table_of_contents:
   label: 本文
   type: mulu
   level: 1
-hash: sha256:4675d64ade8e981a84c055be26575f932482f28c24c20ddb6ec1d20979a7f980
+hash: sha256:1c1169e38831e8485072cb08a7996502c5646855e6d0ea0bdf1c82bcd2a91f1c
